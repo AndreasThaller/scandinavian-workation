@@ -10,7 +10,7 @@ Internet und Technik, Ausstattung, Regionen und Routen, Arbeitsalltag, Kosten, C
 ## Lizenz
 
 Der Text steht unter [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de). Illustrationen und
-Cover sind nicht frei lizenziert. Details in [LICENSE.md](LICENSE.md).
+Cover sind nicht frei lizenziert. Lizenztext in [LICENSE](LICENSE), Erläuterung in [LIZENZHINWEISE.md](LIZENZHINWEISE.md).
 
 ## Aufbau
 

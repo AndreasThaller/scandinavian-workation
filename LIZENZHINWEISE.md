@@ -1,4 +1,6 @@
-# Lizenz
+# Lizenzhinweise
+
+Der vollständige Lizenztext (englisches Original) liegt als Datei [LICENSE](LICENSE) bei. Diese Datei erklärt, was darunter fällt und was nicht.
 
 **Workation im Wohnmobil – Skandinavien als Homeoffice**, Auflage 1 (2026), Andreas Thaller
 
