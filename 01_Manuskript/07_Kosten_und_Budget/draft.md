@@ -5,7 +5,7 @@
 
 
 
-> „Der Preis einer Sache ist die Menge dessen, was ich Leben nennen will, die dafür eingetauscht werden muss – sofort oder auf lange Sicht.“ – Henry David Thoreau, *Walden* (1854)
+> „Der Preis einer Sache ist die Menge dessen, was ich Leben nennen will, die dafür eingetauscht werden muss – sofort oder auf lange Sicht.“ – Henry David Thoreau, *Walden*, Kapitel „Economy“ (1854), frei übersetzt
 
 Über Geld wird in Camper-Büchern gern in Tabellen mit sehr genauen Zahlen gesprochen. In diesem Kapitel findest du keine Geldbeträge. Das ist eine bewusste Entscheidung, und sie hat zwei Gründe.
 

@@ -5,7 +5,7 @@
 
 
 
-> „Jeder Tag ist eine Reise, und die Reise selbst ist unser Zuhause.“ – frei nach Matsuo Bashō, *Oku no Hosomichi* (um 1689)
+> „Jeder Tag ist eine Reise, und die Reise selbst ist unser Zuhause.“ – frei nach Matsuo Bashō, *Oku no Hosomichi* (Reise 1689, gedruckt 1702)
 
 Für unsere sechs Wochen im Juni und Juli stand nur die Richtung fest: Norden. Den Grobplan haben wir gemeinsam besprochen. Die Fahrstrecke und den jeweiligen Übernachtungsplatz hat dann Uli ausgesucht und mich dabei immer einbezogen. Herausgekommen ist eine Schleife von rund 8.200 Kilometern: die Ostküste Schwedens hinauf, tief ins Landesinnere von Lappland, über Vittangi nach Norwegen zum Nordkap, ein Bogen durch Finnisch-Lappland und dann quer durch Mittelschweden zurück an die Westküste.
 

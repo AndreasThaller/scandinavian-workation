@@ -5,7 +5,7 @@
 
 
 
-> „Die Vollkommenheit scheint nicht dann erreicht, wenn man nichts mehr hinzufügen, sondern wenn man nichts mehr weglassen kann.“ – Antoine de Saint-Exupéry, *Terre des hommes* (1939)
+> „Die Vollkommenheit scheint nicht dann erreicht, wenn man nichts mehr hinzufügen, sondern wenn man nichts mehr weglassen kann.“ – Antoine de Saint-Exupéry, *Terre des hommes* (dt. *Wind, Sand und Sterne*, 1939), eigene Übersetzung
 
 Die Satellitenantenne war bei uns das Herzstück des Arbeitsplatzes – und zugleich das Teil, das am wenigsten Aufwand gemacht hat. Sie kam aus dem Karton und lief ohne Montage. Je nach Platz stand sie am Boden oder auf der Heckbox, immer dort rund um das Wohnmobil, wo sie freie Sicht zum Himmel hatte.
 

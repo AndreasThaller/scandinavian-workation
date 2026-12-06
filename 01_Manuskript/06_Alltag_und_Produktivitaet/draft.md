@@ -5,7 +5,7 @@
 
 
 
-> „Wir haben nicht zu wenig Zeit, sondern wir vergeuden viel davon.“ – Seneca, *Von der Kürze des Lebens*
+> „Wir haben nicht zu wenig Zeit, sondern wir vergeuden viel davon.“ – Seneca, *Von der Kürze des Lebens* (1,3), frei übersetzt
 
 Bisher hieß es an vielen Stellen: Wie das im Alltag aussieht, kommt später. Hier ist dieses Später. In diesem Kapitel treffen Technik, Route, Fahrzeug, Uli, Samy und der Kalender aufeinander – jeden Tag aufs Neue, auf wenigen Quadratmetern.
 
